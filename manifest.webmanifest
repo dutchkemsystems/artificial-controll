@@ -28,5 +28,38 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ]
+  ],
+  "shortcuts": [
+    {
+      "name": "Play Games",
+      "short_name": "Games",
+      "description": "Open the Games Hub and earn C-Roll Coins.",
+      "url": "./index.html?tab=games",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Open Wallet",
+      "short_name": "Wallet",
+      "description": "Check your coins, ledger and unlocks.",
+      "url": "./index.html?tab=wallet",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "AI Developer",
+      "short_name": "Builder",
+      "description": "Build and preview a mini app.",
+      "url": "./index.html?tab=dev",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ],
+  "share_target": {
+    "action": "./index.html",
+    "method": "GET",
+    "enctype": "application/x-www-form-urlencoded",
+    "params": {
+      "title": "shareTitle",
+      "text": "shareText",
+      "url": "shareUrl"
+    }
+  }
 }
